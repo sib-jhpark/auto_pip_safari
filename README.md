@@ -90,3 +90,7 @@ Xcode가 다른 위치에 있다면 `DEVELOPER_DIR`로 경로를 지정하세요
 - [Apple: Safari 영상 PIP 제어](https://developer.apple.com/documentation/webkitjs/adding_picture_in_picture_to_your_safari_media_controls)
 - [Apple: Safari 확장 불러오기와 서명 설정](https://developer.apple.com/documentation/safariservices/running-your-safari-web-extension)
 - [Apple: 확장 앱 패키징](https://developer.apple.com/documentation/safariservices/packaging-a-web-extension-for-safari)
+
+## License
+
+Original project materials are covered by the [MIT + NO CLAUDE License (MITNC-1.0)](LICENSE). Third-party materials retain their own terms.
